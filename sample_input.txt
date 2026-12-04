@@ -1,0 +1,99 @@
+================================================================
+ SAMPLE INPUT - CPU Scheduling Simulator + Banker's Algorithm
+================================================================
+
+The program is interactive, so this file is an annotated listing of
+exactly what was typed during the recorded run in sample_output.txt.
+"arrival / burst" means the two values requested for that process.
+
+----------------------------------------------------------------
+ 1) FCFS (menu option 1)
+----------------------------------------------------------------
+Menu option ......... 1
+Number of processes . 5
+P1  arrival / burst . 0 / 5
+P2  arrival / burst . 1 / 3
+P3  arrival / burst . 2 / 8
+P4  arrival / burst . 3 / 2
+P5  arrival / burst . 4 / 4
+
+----------------------------------------------------------------
+ 2) SJF (menu option 2)
+----------------------------------------------------------------
+Menu option ......... 2
+Number of processes . 5
+P1  arrival / burst . 0 / 5
+P2  arrival / burst . 1 / 3
+P3  arrival / burst . 2 / 8
+P4  arrival / burst . 3 / 2
+P5  arrival / burst . 4 / 4
+
+----------------------------------------------------------------
+ 3) SRTF (menu option 3)
+----------------------------------------------------------------
+Menu option ......... 3
+Number of processes . 5
+P1  arrival / burst . 0 / 5
+P2  arrival / burst . 1 / 3
+P3  arrival / burst . 2 / 8
+P4  arrival / burst . 3 / 2
+P5  arrival / burst . 4 / 4
+
+----------------------------------------------------------------
+ 4) Round Robin (menu option 4)
+----------------------------------------------------------------
+Menu option ......... 4
+Number of processes . 5
+P1  arrival / burst . 0 / 5
+P2  arrival / burst . 1 / 3
+P3  arrival / burst . 2 / 8
+P4  arrival / burst . 3 / 2
+P5  arrival / burst . 4 / 4
+Time quantum ........ 3
+
+----------------------------------------------------------------
+ 5) Banker's Algorithm - SAFE example (menu option 5)
+----------------------------------------------------------------
+Menu option ......... 5
+Number of processes . 5
+Number of resources . 3
+
+Allocation matrix (one row per process):
+  P0 ................ 0 1 0
+  P1 ................ 2 0 0
+  P2 ................ 3 0 2
+  P3 ................ 2 1 1
+  P4 ................ 0 0 2
+
+Max matrix (one row per process):
+  P0 ................ 7 5 3
+  P1 ................ 3 2 2
+  P2 ................ 9 0 2
+  P3 ................ 2 2 2
+  P4 ................ 4 3 3
+
+Available ........... 3 3 2
+
+----------------------------------------------------------------
+ 6) Banker's Algorithm - UNSAFE example (menu option 5)
+----------------------------------------------------------------
+Menu option ......... 5
+Number of processes . 3
+Number of resources . 2
+
+Allocation matrix:
+  P0 ................ 1 0
+  P1 ................ 0 1
+  P2 ................ 1 1
+
+Max matrix:
+  P0 ................ 2 0
+  P1 ................ 0 2
+  P2 ................ 2 2
+
+Available ........... 1 0
+
+----------------------------------------------------------------
+ 7) Exit
+----------------------------------------------------------------
+Menu option ......... 6
