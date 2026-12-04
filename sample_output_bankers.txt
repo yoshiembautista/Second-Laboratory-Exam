@@ -1,0 +1,112 @@
+
+============================================================
+ CPU SCHEDULING AND DEADLOCK AVOIDANCE SIMULATOR
+============================================================
+ 1. FCFS            (non-preemptive)
+ 2. SJF             (non-preemptive)
+ 3. SRTF            (preemptive SJF)
+ 4. Round Robin     (preemptive)
+ 5. Banker's Algorithm
+ 6. Exit
+============================================================
+Select an option [1-6]: 5
+
+============================================================
+BANKER'S ALGORITHM - DEADLOCK AVOIDANCE
+============================================================
+Number of processes: 5
+Number of resources: 3
+Enter the Allocation matrix (5 x 3):
+  Row for P0 (3 values): 0 1 0
+  Row for P1 (3 values): 2 0 0
+  Row for P2 (3 values): 3 0 2
+  Row for P3 (3 values): 2 1 1
+  Row for P4 (3 values): 0 0 2
+Enter the Max matrix (5 x 3):
+  Row for P0 (3 values): 7 5 3
+  Row for P1 (3 values): 3 2 2
+  Row for P2 (3 values): 9 0 2
+  Row for P3 (3 values): 2 2 2
+  Row for P4 (3 values): 4 3 3
+Enter the Available resources (3 values): 3 3 2
+
+Available resources: [ 3  3  2]
+
+Need Matrix (Max - Allocation):
+        R0  R1  R2
+  P0      7   4   3
+  P1      1   2   2
+  P2      6   0   0
+  P3      0   1   1
+  P4      4   3   1
+
+Safety Trace:
+Step  Process  Work Before  Need        Work After
+--------------------------------------------------
+1     P1       [ 3  3  2]   [ 1  2  2]  [ 5  3  2]
+2     P3       [ 5  3  2]   [ 0  1  1]  [ 7  4  3]
+3     P4       [ 7  4  3]   [ 4  3  1]  [ 7  4  5]
+4     P0       [ 7  4  5]   [ 7  4  3]  [ 7  5  5]
+5     P2       [ 7  5  5]   [ 6  0  0]  [10  5  7]
+
+System is in a SAFE state.
+Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+
+============================================================
+ CPU SCHEDULING AND DEADLOCK AVOIDANCE SIMULATOR
+============================================================
+ 1. FCFS            (non-preemptive)
+ 2. SJF             (non-preemptive)
+ 3. SRTF            (preemptive SJF)
+ 4. Round Robin     (preemptive)
+ 5. Banker's Algorithm
+ 6. Exit
+============================================================
+Select an option [1-6]: 5
+
+============================================================
+BANKER'S ALGORITHM - DEADLOCK AVOIDANCE
+============================================================
+Number of processes: 3
+Number of resources: 2
+Enter the Allocation matrix (3 x 2):
+  Row for P0 (2 values): 1 0
+  Row for P1 (2 values): 0 1
+  Row for P2 (2 values): 1 1
+Enter the Max matrix (3 x 2):
+  Row for P0 (2 values): 2 0
+  Row for P1 (2 values): 0 2
+  Row for P2 (2 values): 2 2
+Enter the Available resources (2 values): 1 0
+
+Available resources: [ 1  0]
+
+Need Matrix (Max - Allocation):
+        R0  R1
+  P0      1   0
+  P1      0   1
+  P2      1   1
+
+Safety Trace:
+Step  Process  Work Before  Need     Work After
+-----------------------------------------------
+1     P0       [ 1  0]      [ 1  0]  [ 2  0]
+
+System is in an UNSAFE state (deadlock is possible).
+Processes that could not finish: P1, P2
+
+
+============================================================
+ CPU SCHEDULING AND DEADLOCK AVOIDANCE SIMULATOR
+============================================================
+ 1. FCFS            (non-preemptive)
+ 2. SJF             (non-preemptive)
+ 3. SRTF            (preemptive SJF)
+ 4. Round Robin     (preemptive)
+ 5. Banker's Algorithm
+ 6. Exit
+============================================================
+Select an option [1-6]: 6
+
+Goodbye!

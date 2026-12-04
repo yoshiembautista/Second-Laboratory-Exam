@@ -9,8 +9,13 @@ avoidance algorithm. Only the Python standard library is used.
 | File | Description |
 |------|-------------|
 | `main.py` | The complete program (scheduling + Banker's Algorithm) |
-| `sample_input.txt` | Values typed during the recorded sample run |
-| `sample_output.txt` | Full console transcript of that run |
+| `sample_input.txt` | Values typed for each recorded sample run |
+| `sample_output_fcfs.txt` | Sample run of FCFS |
+| `sample_output_sjf.txt` | Sample run of non-preemptive SJF |
+| `sample_output_srtf.txt` | Sample run of SRTF (preemptive SJF) |
+| `sample_output_rr.txt` | Sample run of Round Robin (quantum = 3) |
+| `sample_output_bankers.txt` | Sample runs of Banker's Algorithm (safe and unsafe cases) |
+| `sample_results_summary.txt` | All sample results collected in one summary |
 | `README.md` | This file |
 
 ## Requirements
@@ -91,13 +96,14 @@ Waiting time    = Turnaround time - Burst time
 - A verdict: **SAFE** with a safe sequence, or **UNSAFE** with the list of
   processes that could not finish
 
-## Sample run
+## Sample runs
 
-`sample_input.txt` lists the values that were entered; `sample_output.txt`
-is the captured transcript. Because the program echoes typed values when its
-input is redirected, the transcript shows both the prompts and the answers.
+Each `sample_output_*.txt` file is one complete run of the program, so it
+contains the menu, the prompts, the echoed input values, and the results for
+that algorithm only. `sample_input.txt` lists the values that were entered
+for every run.
 
-The sample uses five processes:
+The scheduling samples use five processes:
 
 | Process | Arrival | Burst |
 |---------|---------|-------|
@@ -107,7 +113,7 @@ The sample uses five processes:
 | P4 | 3 | 2 |
 | P5 | 4 | 4 |
 
-Results from the sample run:
+Results from the sample runs:
 
 | Algorithm | Average waiting time | Average turnaround time |
 |-----------|----------------------|-------------------------|
@@ -116,7 +122,10 @@ Results from the sample run:
 | SRTF | 4.80 | 9.20 |
 | Round Robin (quantum = 3) | 8.00 | 12.40 |
 
-Banker's Algorithm is demonstrated twice:
+`sample_results_summary.txt` collects the averages, execution orders,
+per-process waiting/turnaround times, and the Banker's results in one place.
+
+Banker's Algorithm is demonstrated twice in `sample_output_bankers.txt`:
 
 - A safe state using the classic 5-process / 3-resource example
   (`Available = [3, 3, 2]`). The safe sequence found is
